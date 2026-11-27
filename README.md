@@ -36,5 +36,6 @@ I am currently working at LS-THIRAUTECH.
 
 - Blog 1 Hobby, Travel : [https://blog.naver.com/skshpapa80/](https://blog.naver.com/skshpapa80/)
 - Blog 2 Diary : [https://skshpapa80.github.io/](https://skshpapa80.github.io/)
+- Blog 3 AdSense : [https://skshpapa80.blogspot.com/](https://skshpapa80.blogspot.com/)
 - SNS : [Youtube](https://www.youtube.com/@CodingPlusPlusTube) / [Linkdin](https://www.linkedin.com/in/skshpapa80/) / [Instagram](https://www.instagram.com/raychodream/) / [Threads](https://www.threads.com/@raychodream/)
 
